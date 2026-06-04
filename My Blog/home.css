@@ -1,0 +1,18 @@
+/*tag selector*/
+body{
+    font-family: arial;
+}
+header{
+    background-color: blue (28, 161, 179);
+    color:white;
+}
+a{
+    color:white;
+}
+img{
+    max-width: 100%;
+}
+/* class selector . */
+.large-text{
+    font-size: 25px;
+}
